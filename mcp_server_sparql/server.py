@@ -28,7 +28,7 @@ def parse_args():
     parser = argparse.ArgumentParser(description="MCP SPARQL Query Server")
     parser.add_argument(
         "--endpoint", 
-        required=True,
+        default="http://dbpedia.org/sparql",
         help="SPARQL endpoint URL (e.g., http://dbpedia.org/sparql)"
     )
     return parser.parse_args()
